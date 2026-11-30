@@ -2,7 +2,9 @@ library(ggplot2)
 library(dplyr)
 library(carData)
 data("CES11")
-dane <- CES11 
+dane <- CES11
+
+#hejjjj:)))
 # 1. Tabela dla edukacji (
 dane_edu <- group_by(CES11, education)
 tabela_edu <- summarise(dane_edu, 
